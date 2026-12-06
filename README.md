@@ -1,8 +1,8 @@
 # Lore plugin
 
-Connects your agent to [Lore](https://mcp.lore.protoductai.com), a private knowledge inbox app for iPhone, through Lore's hosted MCP server at `https://mcp.lore.protoductai.com/mcp`.
+Connects your agent to [Lore](https://lore.protoductai.com), a notebook and review deck app for iPhone, through Lore's hosted MCP server at `https://mcp.lore.protoductai.com/mcp`.
 
-This plugin works in Cursor and Grok Bot. It contains one MCP server and one skill (`get-started`). It has no commands, hooks or local code.
+This plugin works in Cursor and Grok Bot. It contains one MCP server and six skills (`get-started`, `save-conversation`, `weak-review`, `review`, `weekly-review`, `daily-delivery`). It has no commands, hooks or local code.
 
 ## Requirements
 
@@ -17,9 +17,9 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 
 ## Try it
 
-- "Show my latest Lore articles."
-- "Write today's Lore article about how vaccines train the immune system, with three quiz questions."
-- "Which Lore quiz topics am I weakest at?"
+- "Save what I learned in this chat to Lore."
+- "What am I weakest at in Lore? Explain it again and quiz me."
+- "Show my latest Lore notes."
 
 ## Tools
 
@@ -28,6 +28,7 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 | `help` | Explain what Lore can do and whether the tools are usable now | No |
 | `get_access_status` | Check your subscription status | No |
 | `connection_test` | Confirm the connection and record the time in the app | Yes |
+| `conversation_save` | Save what you learned in a conversation as one note with 1 to 3 review questions | Yes |
 | `articles_list` | List your articles | No |
 | `articles_get` | Open one article | No |
 | `articles_search` | Search your published articles | No |
@@ -45,7 +46,7 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and one ski
 
 ## Privacy
 
-Lore only reads and writes your own articles, quizzes and tags. It does not access your email, calendar, files or chat history, and it cannot send messages to anyone. Publishing a delivery may send one private notification to your own iPhone.
+Lore only reads and writes the data in your own Lore account, such as your notes, review questions, tags and images. If you add an image by its web address, Lore downloads that one image to save it. It does not read your email, calendar, files or other chats, and it cannot message anyone. Publishing a delivery may send one private notification to your own iPhone.
 
 - Privacy policy: https://mcp.lore.protoductai.com/privacy
 - Terms: https://mcp.lore.protoductai.com/terms

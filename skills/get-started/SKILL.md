@@ -1,22 +1,27 @@
 ---
 name: get-started
-description: Use when the user wants to start using Lore, asks what Lore can do, or wants articles and quizzes written into or read from their Lore inbox. Explains the tools and suggests first requests.
+description: Use when the user first connects Lore, wants to start using it or asks what Lore can do. Checks the connection, explains that Lore keeps what the user learns in the chat and asks them again later in the Lore iPhone app, and suggests the first thing to try.
 ---
 
 # Get started with Lore
 
-Lore is the user's private knowledge inbox, the same one they read in the Lore iPhone app. The agent researches and writes; Lore keeps and shows it, and quizzes the user so it sticks.
+Lore is the user's notebook and review deck for what they learn with you. It has no AI of its own: you explain and write, Lore keeps it and asks the user again in the Lore iPhone app the next morning, then after 3, 7, 21 and 60 days.
 
-1. The user connects Lore and signs in with their Lore account. An active Lore Pro subscription is required. Without it, only `help` and `get_access_status` work.
-2. Suggest a first request:
-   - "Show my latest Lore articles."
-   - "Write today's Lore article about how vaccines train the immune system, with three quiz questions."
-   - "Which Lore quiz topics am I weakest at?"
-3. Lore can list, search and open articles, write new articles with sources, add quiz questions, organize tags, archive articles, check weak topics, and publish a day's delivery to the user's iPhone.
+When the user first connects Lore or asks what it does:
+
+1. Call `connection_test`. It works on any plan and says whether saving is available. If it is not, tell the user once, in their language, that saving needs Lore Pro, and go on with the conversation.
+2. Explain Lore in two sentences in the user's language, for example: "When a conversation teaches you something, say *save this to Lore*. I'll keep your question, what you understood and where you got stuck, with a few questions Lore will ask you tomorrow morning."
+3. Suggest a first request and let the user pick:
+   - "Save what I learned in this chat to Lore."
+   - "What am I weakest at in Lore? Explain it again and quiz me."
+   - "Show my latest Lore notes."
+4. Call `help` if you need today's date (Asia/Tokyo) or the quiz rubric.
+
+To save a conversation, follow the `save-conversation` skill. To look at what has not stuck, follow the `weak-review` skill. For a quiz session in the chat, follow the `review` skill. For a look back on the week, follow the `weekly-review` skill. To research articles and publish them together, follow the `daily-delivery` skill.
 
 Rules:
-- Cite at least one real source in every article. Do not invent sources.
-- Call `deliveries_commit` only once per delivery and only when the user wants it published; it sends one notification to their iPhone.
-- Before archiving an article or deactivating a question, name it and get the user's confirmation.
-- Lore only reads and writes the user's own articles, quizzes and tags. It does not read their email, calendar or files.
-- If a tool says a subscription is required, tell the user that plainly. Do not suggest purchases or link to plans.
+- Saving is always the user's choice: save only when they ask or agree.
+- Cite only real sources you actually used. Do not invent sources.
+- Before archiving a note or deactivating a question, name it and get the user's confirmation.
+- Lore only reads and writes the data in the user's own Lore account, such as their notes, review questions, tags and images. It does not read their email, calendar, files or other chats.
+- Without Lore Pro, `help`, `get_access_status` and `connection_test` still work. If a tool says a subscription is required, tell the user that plainly. Do not suggest purchases or link to plans.
