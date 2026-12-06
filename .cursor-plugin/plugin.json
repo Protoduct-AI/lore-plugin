@@ -1,8 +1,8 @@
 {
   "name": "lore",
   "displayName": "Lore",
-  "version": "1.0.0",
-  "description": "Write articles and quizzes into your private Lore knowledge inbox through Lore's hosted MCP server. Requires a Lore Pro subscription.",
+  "version": "1.1.0",
+  "description": "Save what you learn with your agent to your Lore notebook, and get asked again later on your iPhone, through Lore's hosted MCP server. Requires a Lore Pro subscription.",
   "author": {
     "name": "ProtoductAI Inc.",
     "email": "support@protoductai.com"
