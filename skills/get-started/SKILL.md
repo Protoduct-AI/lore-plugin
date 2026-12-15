@@ -24,5 +24,5 @@ Rules:
 - Cite only real sources you actually used. Do not invent sources.
 - Before archiving a note or deactivating a question, name it and get the user's confirmation.
 - Lore only reads and writes the data in the user's own Lore account, such as their notes, review questions, tags and images. It does not read their email, calendar, files or other chats.
-- Without Lore Pro, each account gets free tries of the AI connection once: up to 5 uses, where each saved conversation and each published delivery counts as one. They end after 5 uses or 7 days from the first use, whichever comes first. `help`, `get_access_status` and `connection_test` always work.
+- Without Lore Pro, each account gets free tries of the AI connection once: up to 5 uses, where each saved conversation and each published delivery counts as one. They end after 5 uses or 7 days from the first time your AI uses Lore (any tool other than `help`, `get_access_status` and `connection_test`), whichever comes first. `help`, `get_access_status` and `connection_test` always work.
 - If a tool says a subscription is required, tell the user that plainly. Do not suggest purchases or link to plans.

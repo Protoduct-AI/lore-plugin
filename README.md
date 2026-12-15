@@ -8,7 +8,7 @@ This plugin works in Cursor and Grok Bot. It contains one MCP server and six ski
 
 - A Lore account (the one you use in the Lore iPhone app).
 - Lore Pro for ongoing use. Without Pro, each Lore account gets free tries of the AI connection once: up to 5 uses, where saving a conversation (`conversation_save`) and publishing a delivery (`deliveries_commit`) each count as one. While they last, the other tools work too.
-- The free tries end after 5 uses or 7 days from the first use, whichever comes first, and do not start again. After that, `help`, `get_access_status` and `connection_test` still work, and every other tool returns a short message saying a subscription is required.
+- The free tries end after 5 uses or 7 days from the first time your AI uses Lore (any tool other than `help`, `get_access_status` and `connection_test`), whichever comes first, and do not start again. After that, `help`, `get_access_status` and `connection_test` still work, and every other tool returns a short message saying a subscription is required.
 
 ## Connect
 
